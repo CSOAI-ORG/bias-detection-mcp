@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/bias-detection-mcp.html)
 
 # Bias Detection MCP
 
@@ -74,7 +73,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 
 Full catalogue + Anthropic Registry verify links: [https://meok.ai](https://meok.ai)
 
-
 ## Protocol coverage + Universal PAYG
 
 This MCP is part of MEOK's 47-MCP fleet that bridges every active agent-interop protocol
@@ -102,9 +100,6 @@ Each tier above the free self-host adds HMAC-signed attestations verifiable at
 buyers can deploy without vendor-lock-in objections.
 
 <!-- mcp-name: io.github.CSOAI-ORG/bias-detection-mcp -->
-
-
-
 
 ## Configuration
 
